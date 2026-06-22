@@ -1,0 +1,15 @@
+<Container version="2">
+  <Name>TradeMe-Scraper</Name>
+  <Repository>ghcr.io/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME:latest</Repository>
+  <Registry>https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Overview>Automated browser-driven scraper to sync active TradeMe listings, watchers, and bids with Home Assistant via MQTT entirely from public pages.</Overview>
+  <Category>HomeAutomation: Status:Tools:</Category>
+  <Icon>https://raw.githubusercontent.com/home-assistant/brands/master/core_images/icon.png</Icon>
+  <Config Name="Trade Me Member ID" Target="TRADEME_MEMBER_ID" Default="2878494" Description="Your public TradeMe Member ID" Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="MQTT Broker IP" Target="MQTT_BROKER_IP" Default="192.168.1.107" Description="IP address of your local MQTT Broker / Home Assistant instance" Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="MQTT Port" Target="MQTT_PORT" Default="1883" Description="Port of your MQTT Broker" Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="MQTT Topic" Target="MQTT_TOPIC" Default="homeassistant/sensor/trademe_seller/state" Description="The MQTT topic Home Assistant listens to" Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="Scrape Interval (Seconds)" Target="SCRAPE_INTERVAL" Default="3600" Description="Time to wait between scraping sweeps (3600 = 1 hour)" Type="Variable" Display="always" Required="true" Mask="false"/>
+</Container>
