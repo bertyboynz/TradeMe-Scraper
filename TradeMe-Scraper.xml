@@ -1,7 +1,7 @@
 <Container version="2">
   <Name>TradeMe-Scraper</Name>
-  <Repository>ghcr.io/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME:latest</Repository>
-  <Registry>https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME</Registry>
+  <Repository>ghcr.io/bertyboynz/TradeMe-Scraper:latest</Repository>
+  <Registry>https://github.com/bertyboynz/TradeMe-Scraper</Registry>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <Overview>Automated browser-driven scraper to sync active TradeMe listings, watchers, and bids with Home Assistant via MQTT entirely from public pages.</Overview>
