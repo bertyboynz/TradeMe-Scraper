@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#dbe3ee"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b66e8"/>
+      <stop offset="1" stop-color="#3641b8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff066"/>
+      <stop offset="1" stop-color="#eab308"/>
+    </linearGradient>
+    <clipPath id="tile">
+      <rect width="512" height="512" rx="112"/>
+    </clipPath>
+    <clipPath id="photoclip">
+      <rect x="142" y="128" width="232" height="150" rx="16"/>
+    </clipPath>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- background tile -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- soft shadow behind card -->
+  <ellipse cx="290" cy="300" rx="190" ry="190" fill="#000000" opacity="0.30" filter="url(#soft)"/>
+
+  <!-- listing card -->
+  <rect x="118" y="104" width="280" height="300" rx="28" fill="url(#card)"/>
+  <g clip-path="url(#photoclip)">
+    <rect x="142" y="128" width="232" height="150" fill="url(#photo)"/>
+    <circle cx="196" cy="172" r="17" fill="#ffeb33"/>
+    <path d="M142 278 L216 198 L268 254 L310 210 L374 278 Z" fill="#2f3aa9"/>
+  </g>
+  <rect x="142" y="306" width="200" height="14" rx="7" fill="#c3cdd9"/>
+  <rect x="142" y="334" width="146" height="14" rx="7" fill="#c3cdd9"/>
+
+  <!-- magnifying glass -->
+  <circle cx="360" cy="352" r="52" fill="#4854d3" opacity="0.22"/>
+  <circle cx="360" cy="352" r="60" fill="none" stroke="url(#gold)" stroke-width="18"/>
+  <ellipse cx="341" cy="330" rx="14" ry="8" fill="#ffffff" opacity="0.75" transform="rotate(-35 341 330)"/>
+  <rect x="404" y="396" width="96" height="24" rx="12" fill="url(#gold)" transform="rotate(45 404 396)"/>
+</svg>
